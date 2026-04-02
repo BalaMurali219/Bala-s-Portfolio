@@ -1,292 +1,241 @@
-@media screen and (max-width:576px) {
-    * {
-        font-size: 12px;
-    }
+/* ================= MOBILE (0px - 576px) ================= */
+@media screen and (max-width: 576px) {
 
-    section {
-        margin-bottom: 50px;
-    }
+  * {
+    font-size: 12px;
+  }
 
-    header {
-        display: none;
-    }
+  section {
+    margin-bottom: 50px;
+  }
 
-    .mobile-hader {
-        display: block;
-    }
+  /* HEADER */
+  header {
+    display: none;
+  }
 
-    .heading-text h4 span {
-        font-size: 14px;
-    }
+  .mobile-hader {
+    display: block;
+  }
 
-    .hero-sec {
-        padding: 20px 0;
-        background-image: none;
-    }
+  .logo-name h4 {
+    font-size: 1rem;
+  }
 
-    .prof-name h2 {
-        font-size: 16px;
-        color: #fff;
-    }
+  /* HERO SECTION FIX */
+  .hero-sec {
+    padding: 20px 0;
+    background-image: none;
+  }
 
-    .prof-name h3 {
-        font-size: 30px;
-    }
+  .hero-sec .row {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
 
-    .prof-name h4 span {
-        font-size: 18px;
-    }
+  .prof-name {
+    margin: 20px 10px;
+  }
 
-    .prof-name p {
-        font-size: 13px;
-    }
+  .prof-name h2 {
+    font-size: 18px;
+  }
 
-    .prof-name {
-        margin: 0 2rem;
-    }
+  .prof-name h3 {
+    font-size: 26px;
+  }
 
-    .logo-name h4 {
-        font-size: 1rem;
-    }
+  .prof-name h4 span {
+    font-size: 16px;
+  }
 
-    .follow-me {
-        display: none;
-    }
+  .prof-name p {
+    font-size: 13px;
+    text-align: center;
+  }
 
-    .my-pic::after {
-        width: 75%;
-        border: 0.3rem dashed;
-        border-color: var(--primary);
-    }
+  .btn-contact {
+    padding: 15px 0;
+  }
 
-    .my-pic img {
-        width: 75%;
-    }
+  /* IMAGE FIX (IMPORTANT) */
+  .my-pic {
+    width: 250px;
+    height: 250px;
+    margin: 20px auto;
+  }
 
-    .about-card::before {
-        transform: translate(-50%, 0px);
-        left: 50%;
-        width: 99%;
-    }
+  .my-pic img {
+    width: 100%;
+    height: 100%;
+  }
 
-    .work-period {
-        display: none;
-    }
+  .my-pic::after {
+    width: 105%;
+    height: 105%;
+    border: 3px dashed var(--primary);
+  }
 
-    .work-line::before {
-        left: 5%;
-    }
+  /* FOLLOW ICON REMOVE */
+  .follow-me {
+    display: none;
+  }
 
-    .skill-card {
-        box-shadow: rgb(255 255 255 / 28%) 3px 4px 4px 1px;
-    }
+  /* ABOUT SECTION */
+  .about-card-row {
+    padding: 1rem;
+  }
 
-    .skill-card img {
-        padding: 10px;
-    }
+  .about-img {
+    margin-bottom: 15px;
+  }
 
-    .skill-card h5 {
-        padding-bottom: 10px;
-    }
+  .about-img img {
+    max-height: 250px;
+  }
 
-    .social-connet li {
-        width: 100%;
-    }
+  .about-content {
+    text-align: left;
+  }
 
-    .social-connet {
-        margin-bottom: 50px;
-        padding-top: 1rem;
-    }
+  .about-box {
+    padding: 10px;
+  }
 
-    .contact-form {
-        padding-top: 1rem;
-    }
+  .about-box h5 {
+    font-size: 13px;
+  }
 
-    .comp-text {
-        padding: 1.5rem 1rem;
-    }
+  .about-box p {
+    font-size: 11px;
+  }
 
-    .comp-logo {
-        display: flex;
-        align-items: center;
-    }
+  .about-content ul {
+    justify-content: center;
+  }
 
-    .comp-logo img {
-        margin: 0 10px 0 0;
-        width: 40px;
-        height: 40px;
-    }
+  /* COUNTERS */
+  #counters {
+    flex-direction: column;
+    align-items: center;
+  }
 
-    .comp-text h5 {
-        padding-bottom: 0;
-        display: flex;
-        flex-direction: column;
-    }
+  .counter-box {
+    padding: 15px;
+    margin: 10px 0;
+    width: 90%;
+  }
 
-    .comp-text h6 {
-        padding: 2px;
-    }
+  .counter-box p {
+    font-size: 10px;
+  }
 
-    .comp-text h6 span:nth-child(1) {
-        padding: 10px 0 0 0;
-    }
+  .count {
+    font-size: 1.2rem;
+  }
 
-    .comp-text p {
-        font-weight: 300;
-        padding-top: 5px;
-        font-size: 13px;
-    }
+  /* SKILLS */
+  .skill-card {
+    box-shadow: rgb(255 255 255 / 28%) 3px 4px 4px 1px;
+  }
 
-    .comp-text h5 a {
-        font-size: 18px;
-    }
+  .skill-card img {
+    padding: 10px;
+  }
 
-    .comp-text h5 span {
-        font-size: 12px;
-    }
+  .skill-card h5 {
+    font-size: 12px;
+  }
 
-    .company-card::after {
-        left: -5%;
-    }
-    .company-card{
-        height: 530px;
-    }
-    .card-end{
-        top: 25px;
-    }
+  /* PROJECTS */
+  .company-card {
+    width: 100%;
+    height: auto;
+  }
 
-    .about-card-row {
-        padding: 0.5rem;
-    }
+  .comp-text {
+    padding: 1.5rem 1rem;
+  }
 
-    .click-top a i {
-        font-size: 18px;
-        padding: 8px;
-    }
+  .comp-text h5 {
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+  }
 
-    .click-top a {
-        bottom: 3%;
-        right: 5%;
-    }
+  .comp-text p {
+    font-size: 13px;
+  }
 
-    .prof-name p {
-        font-size: 12px;
-    }
+  .card-end {
+    top: 0;
+  }
 
-    .skill-card h5 {
-        font-size: 12px;
-    }
+  /* CONTACT */
+  .social-connet li {
+    width: 100%;
+  }
 
-    .counter-box {
-        padding: 15px;
-        margin: 5px;
-        box-shadow: rgb(255 255 255 / 28%) 2px 2px 5px;
-    }
+  .social-connet {
+    margin-bottom: 30px;
+    padding-top: 1rem;
+  }
 
-    .counter-box p {
-        font-size: 10px !important;
-    }
+  .contact-form {
+    padding-top: 1rem;
+  }
 
-    .count {
-        font-size: 1rem;
-    }
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 13px;
+  }
+
+  /* FOOTER */
+  .copy-right p {
+    font-size: 12px;
+  }
 }
 
-@media screen and (min-width:577px) and (max-width:992px) {
-    .menu li a {
-        font-size: 0.7rem;
-    }
 
-    .logo-name h4 {
-        font-size: 1rem;
-    }
+/* ================= TABLET (577px - 992px) ================= */
+@media screen and (min-width: 577px) and (max-width: 992px) {
 
-    .btn-cv a {
-        border: 2px solid var(--primary);
-        padding: 2px 6px;
-    }
+  .menu li a {
+    font-size: 0.8rem;
+  }
 
-    .hero-sec {
-        padding: 50px 0;
-        background-size: cover;
-    }
+  .logo-name h4 {
+    font-size: 1rem;
+  }
 
-    .follow-me {
-        position: fixed;
-        top: 10%;
-        left: 95%;
-        animation: follow 4s linear infinite;
-    }
+  .btn-cv a {
+    padding: 4px 8px;
+  }
 
-    .work-period h5 span {
-        font-size: 12px;
-    }
+  .hero-sec {
+    padding: 50px 0;
+  }
 
-    .work-line::before {
-        left: 0%;
-    }
+  .follow-me {
+    top: 10%;
+    left: 90%;
+  }
 
-    .company-card::after {
-        left: -3%;
-    }
+  .company-card {
+    margin-top: 2rem;
+  }
 
-    .company-card::before {
-        top: 24%;
-        left: -11.6%;
-        height: 25px;
-        width: 25px;
-        padding: 4px 6px;
-        font-size: 12px;
-    }
+  .counter-box {
+    padding: 20px;
+    margin: 10px;
+  }
 
+  #counters {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 
-
-    .company-card {
-        margin-top: 4rem;
-    }
-
-    .social-connet li {
-        width: 100%;
-    }
-
-    .counter-box {
-        padding: 20px;
-        margin: 10px;
-    }
-}
-
-@media screen and (max-width:576px) {
-
-    .about-card-row {
-        padding: 1rem;
-    }
-
-    .about-img {
-        margin-bottom: 15px;
-    }
-
-    .about-img img {
-        max-height: 250px;
-    }
-
-    .about-content {
-        text-align: left;
-    }
-
-    .about-box {
-        padding: 10px;
-    }
-
-    .about-box h5 {
-        font-size: 13px;
-    }
-
-    .about-box p {
-        font-size: 11px;
-    }
-
-    .about-content ul li img {
-        width: 30px;
-        height: 30px;
-    }
+  .counter-box {
+    width: 45%;
+  }
 }
