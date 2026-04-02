@@ -1,0 +1,292 @@
+@media screen and (max-width:576px) {
+    * {
+        font-size: 12px;
+    }
+
+    section {
+        margin-bottom: 50px;
+    }
+
+    header {
+        display: none;
+    }
+
+    .mobile-hader {
+        display: block;
+    }
+
+    .heading-text h4 span {
+        font-size: 14px;
+    }
+
+    .hero-sec {
+        padding: 20px 0;
+        background-image: none;
+    }
+
+    .prof-name h2 {
+        font-size: 16px;
+        color: #fff;
+    }
+
+    .prof-name h3 {
+        font-size: 30px;
+    }
+
+    .prof-name h4 span {
+        font-size: 18px;
+    }
+
+    .prof-name p {
+        font-size: 13px;
+    }
+
+    .prof-name {
+        margin: 0 2rem;
+    }
+
+    .logo-name h4 {
+        font-size: 1rem;
+    }
+
+    .follow-me {
+        display: none;
+    }
+
+    .my-pic::after {
+        width: 75%;
+        border: 0.3rem dashed;
+        border-color: var(--primary);
+    }
+
+    .my-pic img {
+        width: 75%;
+    }
+
+    .about-card::before {
+        transform: translate(-50%, 0px);
+        left: 50%;
+        width: 99%;
+    }
+
+    .work-period {
+        display: none;
+    }
+
+    .work-line::before {
+        left: 5%;
+    }
+
+    .skill-card {
+        box-shadow: rgb(255 255 255 / 28%) 3px 4px 4px 1px;
+    }
+
+    .skill-card img {
+        padding: 10px;
+    }
+
+    .skill-card h5 {
+        padding-bottom: 10px;
+    }
+
+    .social-connet li {
+        width: 100%;
+    }
+
+    .social-connet {
+        margin-bottom: 50px;
+        padding-top: 1rem;
+    }
+
+    .contact-form {
+        padding-top: 1rem;
+    }
+
+    .comp-text {
+        padding: 1.5rem 1rem;
+    }
+
+    .comp-logo {
+        display: flex;
+        align-items: center;
+    }
+
+    .comp-logo img {
+        margin: 0 10px 0 0;
+        width: 40px;
+        height: 40px;
+    }
+
+    .comp-text h5 {
+        padding-bottom: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .comp-text h6 {
+        padding: 2px;
+    }
+
+    .comp-text h6 span:nth-child(1) {
+        padding: 10px 0 0 0;
+    }
+
+    .comp-text p {
+        font-weight: 300;
+        padding-top: 5px;
+        font-size: 13px;
+    }
+
+    .comp-text h5 a {
+        font-size: 18px;
+    }
+
+    .comp-text h5 span {
+        font-size: 12px;
+    }
+
+    .company-card::after {
+        left: -5%;
+    }
+    .company-card{
+        height: 530px;
+    }
+    .card-end{
+        top: 25px;
+    }
+
+    .about-card-row {
+        padding: 0.5rem;
+    }
+
+    .click-top a i {
+        font-size: 18px;
+        padding: 8px;
+    }
+
+    .click-top a {
+        bottom: 3%;
+        right: 5%;
+    }
+
+    .prof-name p {
+        font-size: 12px;
+    }
+
+    .skill-card h5 {
+        font-size: 12px;
+    }
+
+    .counter-box {
+        padding: 15px;
+        margin: 5px;
+        box-shadow: rgb(255 255 255 / 28%) 2px 2px 5px;
+    }
+
+    .counter-box p {
+        font-size: 10px !important;
+    }
+
+    .count {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (min-width:577px) and (max-width:992px) {
+    .menu li a {
+        font-size: 0.7rem;
+    }
+
+    .logo-name h4 {
+        font-size: 1rem;
+    }
+
+    .btn-cv a {
+        border: 2px solid var(--primary);
+        padding: 2px 6px;
+    }
+
+    .hero-sec {
+        padding: 50px 0;
+        background-size: cover;
+    }
+
+    .follow-me {
+        position: fixed;
+        top: 10%;
+        left: 95%;
+        animation: follow 4s linear infinite;
+    }
+
+    .work-period h5 span {
+        font-size: 12px;
+    }
+
+    .work-line::before {
+        left: 0%;
+    }
+
+    .company-card::after {
+        left: -3%;
+    }
+
+    .company-card::before {
+        top: 24%;
+        left: -11.6%;
+        height: 25px;
+        width: 25px;
+        padding: 4px 6px;
+        font-size: 12px;
+    }
+
+
+
+    .company-card {
+        margin-top: 4rem;
+    }
+
+    .social-connet li {
+        width: 100%;
+    }
+
+    .counter-box {
+        padding: 20px;
+        margin: 10px;
+    }
+}
+
+@media screen and (max-width:576px) {
+
+    .about-card-row {
+        padding: 1rem;
+    }
+
+    .about-img {
+        margin-bottom: 15px;
+    }
+
+    .about-img img {
+        max-height: 250px;
+    }
+
+    .about-content {
+        text-align: left;
+    }
+
+    .about-box {
+        padding: 10px;
+    }
+
+    .about-box h5 {
+        font-size: 13px;
+    }
+
+    .about-box p {
+        font-size: 11px;
+    }
+
+    .about-content ul li img {
+        width: 30px;
+        height: 30px;
+    }
+}
